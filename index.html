@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rootbond Co. | Luxury Clothing</title>
+    <meta name="description" content="Rootbond Co. - Timeless luxury clothing for the modern individual.">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap');
+
+        :root {
+            --gold: #d4af37;
+            --dark: #0f0f0f;
+            --light: #f8f5f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(15, 15, 15, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        nav a {
+            color: var(--light);
+            text-decoration: none;
+            margin-left: 40px;
+            font-weight: 400;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)), url('https://images.unsplash.com/photo-1610030469983-c6d57e7f7b8c?ixlib=rb-4.0.3&auto=format&fit=crop&q=90') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 5.5rem;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            letter-spacing: 4px;
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 50px;
+            border: 2px solid var(--gold);
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            transition: all 0.4s;
+        }
+
+        .btn:hover {
+            background-color: var(--gold);
+            color: var(--dark);
+        }
+
+        section {
+            padding: 120px 8%;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.2rem;
+            text-align: center;
+            margin-bottom: 80px;
+            color: var(--gold);
+        }
+
+        .about {
+            background-color: #1a1a1a;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.25rem;
+            opacity: 0.85;
+        }
+
+        .products {
+            background-color: var(--dark);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+        }
+
+        .product-card {
+            background: #1a1a1a;
+            overflow: hidden;
+            transition: transform 0.4s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-15px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .product-info h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            margin-bottom: 8px;
+        }
+
+        .price {
+            color: var(--gold);
+            font-size: 1.3rem;
+            font-weight: 500;
+        }
+
+        footer {
+            background-color: #0a0a0a;
+            padding: 80px 8% 40px;
+            text-align: center;
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .footer-links a {
+            color: #aaa;
+            margin: 0 20px;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            color: var(--gold);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 3.8rem;
+            }
+            nav a {
+                margin-left: 20px;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">ROOTBOND</a>
+        <nav>
+            <a href="#">Shop</a>
+            <a href="#">Collections</a>
+            <a href="#">About</a>
+            <a href="#">Journal</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Rootbond Co.</h1>
+            <p>Timeless elegance. Modern craftsmanship.</p>
+            <a href="#" class="btn">Explore the Collection</a>
+        </div>
+    </section>
+
+    <section class="about">
+        <h2>Our Story</h2>
+        <p>
+            Rootbond Co. was founded on the belief that true luxury lies in simplicity, quality, and soul. 
+            Each piece is meticulously crafted from the finest materials, designed to transcend seasons and become part of your legacy.
+        </p>
+    </section>
+
+    <section class="products">
+        <h2>Signature Collection</h2>
+        <div class="grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&auto=format&fit=crop&q=80" alt="Cashmere Overcoat">
+                <div class="product-info">
+                    <h3>Black Cashmere Overcoat</h3>
+                    <p class="price">$1,295</p>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1505022610485-0249ba5b3675?ixlib=rb-4.0.3&auto=format&fit=crop&q=80" alt="Linen Shirt">
+                <div class="product-info">
+                    <h3>Italian Linen Shirt</h3>
+                    <p class="price">$285</p>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1544967276-1e3f4e9c8d0b?ixlib=rb-4.0.3&auto=format&fit=crop&q=80" alt="Leather Jacket">
+                <div class="product-info">
+                    <h3>Italian Lambskin Jacket</h3>
+                    <p class="price">$1,850</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p style="font-size: 2rem; margin-bottom: 30px; font-family: 'Playfair Display', serif; color: var(--gold);">Rootbond Co.</p>
+        <div class="footer-links">
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">Contact</a>
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+        </div>
+        <p style="margin-top: 60px; opacity: 0.5; font-size: 0.9rem;">
+            &copy; 2026 Rootbond Co. All rights reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
